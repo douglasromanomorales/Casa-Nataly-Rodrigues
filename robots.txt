@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.casanatalyrodrigues.com.br/sitemap.xml
